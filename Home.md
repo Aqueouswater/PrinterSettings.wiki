@@ -1,0 +1,2 @@
+Welcome to the PrinterSettings wiki!
+Tutorial can be found here: [2015 3D Printer Troubleshooting and Tutorial](https://docs.google.com/document/d/16qI9cEfivvgh99aaw5XeEavVjEhg0j7pwcWts0dq6_A/edit?usp=sharing)
